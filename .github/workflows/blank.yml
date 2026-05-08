@@ -5,4 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Hello step
-        run : echo "welcome to GithubActions"
+        run : |
+        echo "line 1"
+        echo "line 2"
+        
